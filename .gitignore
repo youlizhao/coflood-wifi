@@ -1,0 +1,25 @@
+# IDE / Editor
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Conda environment
+conda_env/
+
+# Simulation output
+result.txt
+cdl.png
+figs/
